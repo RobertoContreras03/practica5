@@ -24,7 +24,7 @@
         "publish": {
             "provider": "github",
             "owner": "RobertoContreras03",
-            "repo": "Mi-reproductor-de-Musica"
+            "repo": "practica5"
         }
 
     }
